@@ -56,3 +56,18 @@ hydra -l admin -P common/top-10k.txt ssh://10.0.0.5
 
 ## 📚 Provenienza e licenze
 Vedi `SOURCES.md`. Licenza del progetto: MIT (`LICENSE`).
+
+## 🧰 Strumenti
+
+`scripts/crack-time.py` — stima i tempi di cracking (dictionary + brute-force), utile per la didattica:
+
+    # dictionary attack sul master (hash MD5)
+    python3 scripts/crack-time.py --algo md5 --wordlist master/master-passwords.txt
+
+    # brute-force con bcrypt fino a 10 caratteri
+    python3 scripts/crack-time.py --algo bcrypt --max-len 10
+
+    # velocità reale misurata sul proprio hardware con `hashcat -b`
+    python3 scripts/crack-time.py --rate 5e10 --wordlist dictionaries/it.txt
+
+Preset di velocità disponibili: md5, ntlm, sha1, sha256, bcrypt, wpa2 (valori indicativi, didattici).
