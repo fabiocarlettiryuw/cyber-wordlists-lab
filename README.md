@@ -73,3 +73,7 @@ Vedi `SOURCES.md`. Licenza del progetto: MIT (`LICENSE`).
     python3 scripts/crack-time.py --rate 5e10 --wordlist dictionaries/it.txt
 
 Preset di velocità disponibili: md5, ntlm, sha1, sha256, bcrypt, wpa2 (valori indicativi, didattici).
+
+---
+
+Ideato e realizzato da **Fabio Carletti** aka *Ryuw*.
