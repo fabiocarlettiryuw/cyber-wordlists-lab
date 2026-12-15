@@ -10,3 +10,5 @@ Le liste aggregate mantengono l'attribuzione alle fonti originali.
 
 I pattern da tastiera e le liste in `by-country/` sono materiale originale di questo progetto.
 Verifica sempre la licenza nel repository di origine prima di ridistribuire.
+
+- [scipag/password-list](https://github.com/scipag/password-list) — liste di password per paese (cartella `countries/`) → `by-country/`. Verifica la licenza nel repo prima di ridistribuire.
