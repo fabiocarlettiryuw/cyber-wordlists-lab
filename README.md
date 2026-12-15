@@ -11,6 +11,8 @@
 
 # Cyber Wordlists Lab
 
+*Read this page in [English](README.en.md).*
+
 Raccolta curata di **liste di password** (solo stringhe) per attività di
 **penetration testing autorizzato in ambiente locale/lab** e per la
 **didattica nei corsi di cybersecurity**.
