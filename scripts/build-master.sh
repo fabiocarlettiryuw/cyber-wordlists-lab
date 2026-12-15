@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+shopt -s nullglob
 set -euo pipefail
 OUT="master/master-passwords.txt"
 echo "[*] Building $OUT"
