@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Cyber Wordlists Lab">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00ff66" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00ff66" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#02110a"/>
+  <g font-family="'Courier New',monospace" font-size="16" fill="url(#fade)">
+    <text x="30"  y="30" writing-mode="tb">7a9F0c1K6zQ4</text>
+    <text x="80"  y="10" writing-mode="tb">p@ssW0rd123$</text>
+    <text x="130" y="50" writing-mode="tb">0x4C6F6F7421</text>
+    <text x="180" y="20" writing-mode="tb">adminroot000</text>
+    <text x="230" y="40" writing-mode="tb">qWe8#Zx2Lm5</text>
+    <text x="280" y="0"  writing-mode="tb">1337h4x0rPwn</text>
+    <text x="330" y="60" writing-mode="tb">letmein__666</text>
+    <text x="380" y="25" writing-mode="tb">9F3aD7bC1e0X</text>
+    <text x="1170" y="35" writing-mode="tb">Kx2$mZ9qLp0</text>
+    <text x="1120" y="15" writing-mode="tb">hunter2nope!</text>
+    <text x="1070" y="55" writing-mode="tb">0b10110101AA</text>
+    <text x="1020" y="25" writing-mode="tb">defaultadmin</text>
+  </g>
+  <g transform="translate(160,150)" stroke="#00ff88" stroke-width="5" fill="none" opacity="0.95">
+    <rect x="-34" y="4" width="68" height="54" rx="8" fill="#031a0e"/>
+    <path d="M-22 4 v-18 a22 22 0 0 1 44 0 v18"/>
+    <circle cx="0" cy="26" r="6" fill="#00ff88" stroke="none"/>
+    <rect x="-3" y="30" width="6" height="16" fill="#00ff88" stroke="none"/>
+  </g>
+  <g font-family="'Courier New',monospace" font-weight="bold" text-anchor="middle">
+    <text x="680" y="150" font-size="52" fill="#00ff88">CYBER WORDLISTS LAB</text>
+    <text x="680" y="150" font-size="52" fill="#aaffcc" opacity="0.25" transform="translate(2,-2)">CYBER WORDLISTS LAB</text>
+  </g>
+  <text x="680" y="196" text-anchor="middle" font-family="'Courier New',monospace" font-size="18" letter-spacing="4" fill="#4fbf7f">&gt;_ dictionaries · pentest lab · training</text>
+</svg>
